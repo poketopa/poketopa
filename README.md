@@ -1,11 +1,3 @@
-Java, Spring Boot, PostgreSQL을 사용하는 백엔드 개발자입니다. [기술 블로그](https://poketopa.github.io)에 글을 씁니다.
-
-### 🪢 Knot
-
-팀 회의를 녹음하고, 녹음 내용을 회의록과 결정 사항으로 정리하는 웹 서비스입니다. 우아한테크코스 8기에서 5인 팀으로 개발했으며, 녹음 세션, 음성 업로드, 전사 처리 백엔드를 담당했습니다.
-
-[서비스](https://knoted.kr) · [GitHub](https://github.com/woowacourse-teams/2026-knot)
-
 <br>
 
 ### 📖 교육
@@ -24,8 +16,6 @@ NFT 기반 구매 영수증 관리 시스템 등록 특허 공동발명자
 
 <sub>등록 번호: 10-3028570</sub> <br>
 <sub>등록일: 2026.09.30</sub>
-
-[Naesan](https://github.com/poketopa/naesan)은 특허 아이디어를 바탕으로, 구매 증빙을 공유하고 양도할 수 있는 디지털 제품 패스로 구현한 개인 프로젝트입니다. Java, Spring Boot, PostgreSQL, 트랜잭셔널 아웃박스와 온체인 증빙을 사용했습니다.
 
 <br>
 
